@@ -11,6 +11,7 @@ Maintenance checked on 2026-10-28. `Unmaintained` marks projects with no default
 - ~~[revery](https://github.com/revery-ui/revery) ⚡️ Native, high-performance, cross-platform desktop apps - built with Reason!~~ Unmaintained (last commit: [2021-08-27](https://github.com/revery-ui/revery/commit/141f70f69d6abd69674b46d805a783411b38cd79))
 - [Azul](https://github.com/maps4print/azul) Desktop GUI Framework in Rust
 - [GPUI](https://github.com/zed-industries/zed/tree/main/crates/gpui) GPU-accelerated UI framework for Rust with hybrid immediate and retained mode rendering, used by the Zed editor
+- [Parallax](https://github.com/xuckless/parallax) Takes GPUI apps to Android, iOS, the web and touchscreens, with ready-made widgets that all animate, CSS-like styling, native views and accessibility
 - [Native Shell](https://github.com/longbridge/nsh) Native UI framework for iOS, Android, macOS, Windows, Linux, and the web, with Rust and TSX support
 - ~~[graffiti](https://github.com/cztomsik/graffiti) Rapid GUI development using familiar technologies (javascript, flexbox, css)~~ Unmaintained (last commit: [2023-11-08](https://github.com/cztomsik/graffiti/commit/2851ec38ee0b75b68a60b2fd8a76e4f01c9c3b74))
 - ~~[Muon](https://github.com/ImVexed/muon) Lightweight alternative to Electron written in Golang~~ Unmaintained (last commit: [2022-10-10](https://github.com/ImVexed/muon/commit/63fb5c0bb88207f6a9d76138097354b8bf7b7a69))
