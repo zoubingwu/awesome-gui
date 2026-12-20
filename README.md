@@ -28,6 +28,7 @@ Maintenance checked on 2026-10-28. `Unmaintained` marks projects with no default
 - [nanoui](https://github.com/justrach/nanoui) Desktop apps in Zig, with native UI drawn on the GPU or a web frontend
 - [Neutralinojs](https://github.com/neutralinojs/neutralinojs) Build lightweight cross-platform desktop apps with JavaScript, HTML, and CSS
 - [iced](https://github.com/iced-rs/iced) A cross-platform GUI library for Rust, inspired by Elm
+- [kilim](https://github.com/Tuntii/kilim) Retained-mode desktop GUI library for the iyi language, drawn from scratch on Windows, macOS and Linux, with CSS-like stylesheets
 
 ## UI library
 
